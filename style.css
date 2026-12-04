@@ -28,3 +28,4 @@ ul{padding-right:20px;margin:4px 0}
 .card>b:first-child{color:var(--hd)}
 .steps{display:grid;grid-template-columns:1fr;gap:10px;margin-top:8px}.stp{background:#0f1526;border:1px solid var(--bd);border-radius:12px;padding:8px}.stp svg{width:100%;height:auto;display:block}.stt{font-size:14px;line-height:1.7;margin-top:6px;color:var(--tx)}.stt b{color:#f97316}
 @media(min-width:700px){.steps{grid-template-columns:1fr 1fr}}
+.stp{transition:border-color .3s,box-shadow .3s;cursor:pointer}.stp.on{border-color:#f97316;box-shadow:0 0 0 2px rgba(249,115,22,.35)}.plb{margin:6px 0 4px;width:100%}

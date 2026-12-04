@@ -101,6 +101,7 @@ A.breath=[
 W(1,Sk(Cr(110,70,44,"شهيق"),110,70,0.5,1,5)+Tr(Ar(180,70,235,70,O),8,0,5)+T(215,100,"5 ثوانٍ",L,13),"شهيق"),
 W(2,Sk(Cr(110,70,44,"زفير"),110,70,1,0.5,5)+Tr(Ar(235,70,180,70,O),-8,0,5)+T(215,100,"5 ثوانٍ",L,13),"زفير"),
 ];
+window.ARTH={W:W,T:T,Pn:Pn,Bl:Bl,Ey:Ey,Ar:Ar,Cn:Cn,Ck:Ck,Bd:Bd,Bu:Bu,Ph:Ph,Ct:Ct,Ck2:Ck2,Xx:Xx,Nb:Nb,Sc:Sc,Wv:Wv,Cr:Cr,Tr:Tr,Sk:Sk,Pu:Pu,Pp:Pp,Rt:Rt,Sq:Sq,Bk:Bk,Bar:Bar,L:L,R:R,O:O,G:G,BG:BG};
 window.ART=A;
 window.stepsOf=function(txt){return String(txt).split(/\s*\d+\)\s*/).map(function(s){return s.trim()}).filter(Boolean)};
 var E_=function(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')};

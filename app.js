@@ -21,10 +21,19 @@ const LV={1:"المستوى الأول: الأساسيات",2:"المستوى ا
 R["/academy"]=()=>`<h2>الأكاديمية</h2><select id="lf"><option value="0">كل المستويات</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select><div id="ll"></div><div class="warn">المستوى الرابع (علم نفس كرة القدم) ومعظم موضوعات المستوى الثالث لم تُبنَ بعد. انظر حالة التطبيق.</div>`;
 function lessonList(f){return D.lessons.filter(l=>f==0||l.level==f).map(l=>`<a class="card" style="display:block;text-decoration:none;color:inherit" href="#/lesson/${l.id}"><b>${S.done[l.id]?"✅ ":""}${esc(l.title)}</b><div class="src">${esc(l.en)} · مستوى ${l.level}${l.weak?" · تحتاج مراجعة (دليل محدود)":""}</div></a>`).join("")}
 R.post["/academy"]=()=>{const u=()=>$("#ll").innerHTML=lessonList($("#lf").value);$("#lf").onchange=u;u()};
+
+const SVGINV='<svg viewBox="0 0 300 150" style="width:100%;max-width:340px;background:#12151c;border-radius:10px"><path d="M20 130 Q150 -30 280 130" fill="none" stroke="#f97316" stroke-width="3"/><line x1="20" y1="130" x2="280" y2="130" stroke="#8892a6"/><line x1="20" y1="130" x2="20" y2="15" stroke="#8892a6"/><line x1="150" y1="130" x2="150" y2="35" stroke="#f05252" stroke-dasharray="4"/><text x="150" y="30" fill="#f05252" font-size="11" text-anchor="middle">المنطقة المثلى</text><text x="150" y="145" fill="#cbd2e0" font-size="11" text-anchor="middle">الاستثارة / القلق</text><text x="12" y="70" fill="#cbd2e0" font-size="11" transform="rotate(-90 12 70)">الأداء</text></svg>';
+function deepHtml(id){const d=(D.deep||{})[id];if(!d)return"";
+ const L=a=>a?a.map(x=>`<li>${esc(x)}</li>`).join(""):"";
+ const P=a=>a?a.map(x=>`<p>${esc(x)}</p>`).join(""):"";
+ let h=`<div class="card"><h2>الدرس المعمّق</h2>`;
+ d.sections.forEach(s=>{h+=`<h3>${esc(s.h)}</h3>${P(s.p)}${s.ul?`<ul>${L(s.ul)}</ul>`:""}${P(s.p2)}${s.ol?`<ol>${L(s.ol)}</ol>`:""}${s.svg==="inv"?`<div style="text-align:center">${SVGINV}</div><p class="src">${esc(s.svgcap)}</p>`:""}${P(s.p3)}`});
+ h+=`<h3>مصطلحات الدرس</h3><ul>${d.terms.map(t=>`<li><b>${esc(t[0])}:</b> ${esc(t[1])}</li>`).join("")}</ul></div>`;return h}
 function lesson(id){const l=D.lessons.find(x=>x.id==id);if(!l)return "<p>غير موجود</p>";
  const qs=D.questions.filter(q=>q.l==id);
  return `<a href="#/academy">رجوع</a><h2>${esc(l.title)}</h2><div class="src">${esc(l.en)} · آخر مراجعة للمحتوى: ${D.REVIEW_DATE}</div><div class="warn">هذا المحتوى لم يراجعه متخصص بعد (تحتاج مراجعة). ${l.weak?"دليل هذا الدرس محدود.":""}</div>
  <div class="card"><h3>1. التعريف العلمي (من المصدر)</h3>${esc(l.def)}<h3>2. شرح مبسط</h3>${esc(l.simple)}<h3>3. مثال من كرة القدم</h3>${esc(l.football)}<h3>4. موقف تطبيقي</h3>${esc(l.scen)}<h3>5. تمرين تعليمي</h3>${esc(l.ex)}<h3>6. أخطاء شائعة</h3><ul>${l.mist.map(m=>`<li>${esc(m)}</li>`).join("")}</ul>${l.note?`<div class="info">${esc(l.note)}</div>`:""}${l.refer?`<div class="warn"><b>متى نحيل لمختص:</b> ${esc(l.refer)}</div>`:""}<h3>8. المراجع</h3>${srcLinks(l.src)}</div>
+ ${deepHtml(id)}
  <div class="card"><h3>7. اختبار قصير (${qs.length} أسئلة)</h3><div id="lq"></div></div><textarea id="nt" placeholder="ملاحظاتك على الدرس">${esc(S.notes[id]||"")}</textarea><button class="b s" id="sv">حفظ الملاحظة</button><button class="b" id="dn">${S.done[id]?"تم الإكمال ✅":"تعليم الدرس كمكتمل"}</button>`}
 R["/lesson"]=a=>lesson(a[0]);
 R.post["/lesson"]=a=>{const id=a[0];quizRender($("#lq"),D.questions.filter(q=>q.l==id),"lesson:"+id);$("#sv").onclick=()=>{S.notes[id]=$("#nt").value;save();$("#sv").textContent="تم الحفظ"};$("#dn").onclick=()=>{S.done[id]=1;save();$("#dn").textContent="تم الإكمال ✅"}};

@@ -5,7 +5,7 @@ body.dark{--bg:#14171a;--card:#1f2428;--ink:#f1ede4;--mut:#a7afb7;--pri:#ff5a6e;
 *{box-sizing:border-box}
 html{font-size:18px}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font-family:"Cairo","IBM Plex Arabic","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;line-height:1.75;font-size:1rem;color-scheme:light}
+body{text-align:right;background:var(--bg);color:var(--ink);font-family:"Cairo","IBM Plex Arabic","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;line-height:1.9;font-size:1rem;color-scheme:light}
 body.dark{color-scheme:dark}
 h1{font-size:1.45rem;font-weight:700;color:var(--pri);margin:.3em 0}
 h2{font-size:1.2rem;font-weight:700;color:var(--acc);margin:.5em 0 .3em}

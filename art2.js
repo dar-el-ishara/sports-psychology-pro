@@ -1,6 +1,6 @@
 (function(){
 var H=window.ARTH,W=H.W,Pn=H.Pn,Bl=H.Bl,Ey=H.Ey,Ar=H.Ar,Cn=H.Cn,Ck=H.Ck,Bu=H.Bu,Ph=H.Ph,Ct=H.Ct,Ck2=H.Ck2,Xx=H.Xx,Nb=H.Nb,Cr=H.Cr,Tr=H.Tr,Sk=H.Sk,Pu=H.Pu,Pp=H.Pp,Rt=H.Rt,Sq=H.Sq,Bk=H.Bk,L=H.L,R=H.R,O=H.O,G=H.G,BG=H.BG;
-function T(x,y,t,c,sz){return '<text transform="translate('+x+','+y+') scale(-1,1)" direction="rtl" fill="'+(c||L)+'" font-size="'+(sz||12)+'" text-anchor="middle" font-weight="bold">'+t+'</text>'}
+function T(x,y,t,c,sz){return '<text transform="translate('+x+','+y+') scale(-1,1)" direction="rtl" fill="'+(c||L)+'" font-size="'+(sz||14)+'" text-anchor="middle" font-weight="bold">'+t+'</text>'}
 function rc(x,y,w,h,f,s,r){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+(r||4)+'" fill="'+(f||"none")+'"'+(s?' stroke="'+s+'" stroke-width="2.5"':'')+'/>'}
 function ln(x1,y1,x2,y2,c,w){return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+(c||L)+'" stroke-width="'+(w||2.5)+'" stroke-linecap="round"/>'}
 function grow(x,y,w,h,c,t,dur){var a=Math.min(.85,t);return '<rect x="'+x+'" y="'+y+'" width="0" height="'+h+'" rx="2" fill="'+c+'"><animate attributeName="width" values="0;0;'+w+';'+w+';0" keyTimes="0;'+a+';'+Math.min(.95,a+.2)+';.95;1" dur="'+dur+'s" repeatCount="indefinite"/></rect>'}

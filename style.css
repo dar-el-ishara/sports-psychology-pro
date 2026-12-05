@@ -25,7 +25,7 @@ main{padding:12px;max-width:900px;margin:0 auto;padding-bottom:calc(90px + env(s
 .tile{display:block;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--sec,var(--pri));border-radius:18px;padding:14px 10px;min-height:112px;text-align:center;text-decoration:none;color:var(--ink)}
 .tile i{display:block;line-height:0;color:var(--sec,var(--pri))}
 .tile b{display:block;font-size:1rem;font-weight:800;margin-top:6px;line-height:1.45}
-.tile .sub{display:block;font-size:.72rem;color:var(--mut);margin-top:2px}
+.tile .sub{display:block;font-size:.8rem;color:var(--mut);margin-top:2px}
 h2,h3{scroll-margin-top:60px}
 .warn{background:var(--chip);border:1px solid var(--line);border-right:5px solid var(--warn);color:var(--ink);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:.92rem}
 .info{background:var(--card);border:1px solid var(--line);border-right:5px solid var(--acc);color:var(--ink);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:.92rem}
@@ -37,7 +37,7 @@ button.b.s,a.b.s{background:var(--card);color:var(--pri);border:1px solid var(--
 input,textarea,select{width:100%;padding:8px 10px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-family:inherit;font-size:1rem;margin:6px 0}
 .bar{height:10px;background:var(--chip);border-radius:999px;overflow:hidden;border:1px solid var(--line)}
 .bar>div{height:100%;background:var(--pri)}
-.prog{font-size:.98rem;font-weight:700;color:var(--ink)}
+.prog{font-size:1.15rem;font-weight:700;color:var(--ink)}
 .src{font-size:.78rem;color:var(--mut);word-break:break-word;line-height:1.7}
 .src a{color:var(--acc)}
 .chip{display:inline-block;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.85rem;margin:4px 4px 0 0;color:var(--ink);text-decoration:none;cursor:pointer}
@@ -59,6 +59,8 @@ nav a{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:cent
 nav a.on{color:var(--pri)}
 nav .ni{display:block;height:22px;line-height:0}
 nav .nl{display:block;max-width:100%;overflow:visible}
+#qz p>b{font-size:1.15rem}
+#bd,#ic,#gl,#tl,#rr,#pm{font-size:1.15rem}
 table{width:100%;border-collapse:collapse;font-size:.9rem}
 th,td{border:1px solid var(--line);padding:6px 8px;text-align:right;vertical-align:top}
 sup.cit{font-size:.7em;color:var(--acc);vertical-align:super}

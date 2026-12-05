@@ -2,7 +2,7 @@
 var CS=(document.body?getComputedStyle(document.body):getComputedStyle(document.documentElement));
 function V(n,d){var v=(CS.getPropertyValue(n)||"").trim();return v||d}
 var L=V("--ink","#1f2328"),R=V("--pri","#c8102e"),O=V("--acc","#d97706"),G=V("--mut","#5b636b"),BG=V("--bg","#f6f1e7"),C=V("--chip","#efe6d2");
-function T(x,y,t,c,s){if(String(t).length>15)return "";return '<text transform="translate('+x+','+y+') scale(-1,1)" direction="rtl" fill="'+(c||L)+'" font-size="'+(s||12)+'" text-anchor="middle" font-weight="bold">'+t+'</text>'}
+function T(x,y,t,c,s){if(String(t).length>15)return "";return '<text transform="translate('+x+','+y+') scale(-1,1)" direction="rtl" fill="'+(c||L)+'" font-size="'+(s||14)+'" text-anchor="middle" font-weight="bold">'+t+'</text>'}
 function Pn(x,y,o){o=o||{};var c=o.c||L,a=o.a||"down",s='<g stroke="'+c+'" stroke-width="3" stroke-linecap="round" fill="none">';
 s+='<circle cx="'+x+'" cy="'+(y-36)+'" r="8" fill="'+BG+'"/><line x1="'+x+'" y1="'+(y-28)+'" x2="'+x+'" y2="'+(y-8)+'"/>';
 if(o.walk)s+='<line x1="'+x+'" y1="'+(y-8)+'" x2="'+(x-8)+'" y2="'+(y+10)+'"><animate attributeName="x2" values="'+(x-8)+';'+(x+6)+';'+(x-8)+'" dur=".5s" repeatCount="indefinite"/></line><line x1="'+x+'" y1="'+(y-8)+'" x2="'+(x+8)+'" y2="'+(y+10)+'"><animate attributeName="x2" values="'+(x+8)+';'+(x-6)+';'+(x+8)+'" dur=".5s" repeatCount="indefinite"/></line>';else s+='<line x1="'+x+'" y1="'+(y-8)+'" x2="'+(x-8)+'" y2="'+(y+10)+'"/><line x1="'+x+'" y1="'+(y-8)+'" x2="'+(x+8)+'" y2="'+(y+10)+'"/>';

@@ -54,10 +54,10 @@ ol{padding-right:22px;margin:.4em 0}
 @media(min-width:700px){.steps{grid-template-columns:1fr 1fr}}
 .plb{margin:8px 0 4px;width:100%}
 nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;z-index:10;padding:6px 6px calc(8px + env(safe-area-inset-bottom,0px))}
-nav a{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;text-align:center;padding:4px 1px;color:var(--mut);text-decoration:none;font-size:clamp(10.5px,2.9vw,12px);font-weight:700;line-height:1.6;white-space:nowrap}
+nav a{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;text-align:center;padding:4px 1px;color:var(--mut);text-decoration:none;font-size:clamp(11px,3.05vw,12.5px);font-weight:700;line-height:1.55;white-space:nowrap;letter-spacing:0}
 nav a.on{color:var(--pri)}
 nav .ni{display:block;height:22px;line-height:0}
-nav .nl{display:block}
+nav .nl{display:block;max-width:100%;overflow:visible}
 table{width:100%;border-collapse:collapse;font-size:.9rem}
 th,td{border:1px solid var(--line);padding:6px 8px;text-align:right;vertical-align:top}
 sup.cit{font-size:.7em;color:var(--acc);vertical-align:super}

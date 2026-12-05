@@ -73,3 +73,5 @@ summary{cursor:pointer;font-weight:700}
 .op{font-size:1.05rem;text-align:center;color:var(--ink)}
 .ob{margin:10px 0 4px;padding-inline-start:18px}
 .ob li{margin:6px 0;line-height:1.7}
+.numex{direction:ltr;unicode-bidi:isolate-override}
+.numplan{font-size:1.25rem;font-weight:700}
